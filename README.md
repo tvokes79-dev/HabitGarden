@@ -53,7 +53,6 @@ The project demonstrates:
 - Abstract Classes
 - Association Relationships
 - Composition Relationships
-- MVC Architecture
 
 ### Plant Hierarchy
 
