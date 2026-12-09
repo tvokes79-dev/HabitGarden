@@ -1,0 +1,8 @@
+classpath:C:\Users\Bones\.m2\repository\org\openjfx\javafx-controls\27.0.1.1\javafx-controls-27.0.1.1.jar	306:1796605510950
+classpath:C:\Users\Bones\.m2\repository\org\openjfx\javafx-graphics\27.0.1.1\javafx-graphics-27.0.1.1.jar	306:1796605511143
+classpath:C:\Users\Bones\.m2\repository\org\openjfx\javafx-base\27.0.1.1\javafx-base-27.0.1.1.jar	302:1796605511134
+classpath:C:\Users\Bones\.m2\repository\org\openjfx\javafx-fxml\27.0.1.1\javafx-fxml-27.0.1.1.jar	302:1796605511196
+modulepath:C:\Users\Bones\.m2\repository\org\openjfx\javafx-controls\27.0.1.1\javafx-controls-27.0.1.1-win.jar	2639751:1796605511198
+modulepath:C:\Users\Bones\.m2\repository\org\openjfx\javafx-graphics\27.0.1.1\javafx-graphics-27.0.1.1-win.jar	6233738:1796605511662
+modulepath:C:\Users\Bones\.m2\repository\org\openjfx\javafx-base\27.0.1.1\javafx-base-27.0.1.1-win.jar	752539:1796605511353
+modulepath:C:\Users\Bones\.m2\repository\org\openjfx\javafx-fxml\27.0.1.1\javafx-fxml-27.0.1.1-win.jar	126951:1796605511293
