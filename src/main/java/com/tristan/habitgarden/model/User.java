@@ -95,4 +95,18 @@ public class User {
             achievement.checkRequirement(this);
         }
     }
+    public int getUnlockedAchievementCount()
+    {
+    int count = 0;
+
+    for (Achievement achievement : achievements)
+    {
+        if (achievement.isUnlocked())
+        {
+            count++;
+        }
+    }
+
+    return count;
+    }   
 }

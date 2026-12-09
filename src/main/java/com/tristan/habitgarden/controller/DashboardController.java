@@ -3,12 +3,12 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package com.tristan.habitgarden.controller;
-import com.tristan.habitgarden.model.Flower;
 import com.tristan.habitgarden.model.Session;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import com.tristan.habitgarden.model.User;
+import com.tristan.habitgarden.achievement.Achievement;
 import java.io.IOException;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
@@ -63,7 +63,7 @@ public class DashboardController
         lblWelcome.setText("Welcome, " + user.getUsername());
         lblLongestStreakValue.setText(String.valueOf(user.getLongestStreak()));
         lblCompletedHabitsValue.setText(String.valueOf(user.getTotalHabitsCompleted()));
-        lblAchievementsValue.setText(String.valueOf(user.getAchievements().size()));
+        lblAchievementsValue.setText(String.valueOf(user.getUnlockedAchievementCount()));
         lblPlantCountValue.setText(String.valueOf(user.getGarden().getPlants().size()));
     }   
     
